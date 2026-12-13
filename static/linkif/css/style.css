@@ -3174,3 +3174,121 @@ footer {
   color: var(--gray-700);
   background-color: #fff;
 }
+
+/* Identidade visual suave para Login e Cadastro */
+.cadastro-page,
+.login-linkif {
+  background: linear-gradient(135deg,
+      rgba(168, 230, 181, 0.30) 0%,
+      rgba(210, 235, 247, 0.55) 55%,
+      rgba(184, 215, 235, 0.42) 100%);
+}
+
+.cadastro-card .right-panel,
+.login-container .login-left {
+  background-color: #A8E6B5;
+  color: #173b32;
+}
+
+.cadastro-card .right-panel .content-card,
+.login-container .content-card {
+  background: #A8E6B5;
+  color: #173b32;
+}
+
+.login-container .desc,
+.cadastro-card .desc,
+.cadastro-card .form-label,
+.login-container .form-label,
+.cadastro-card .titulo {
+  color: #173b32;
+}
+
+.login-container .form-control,
+.cadastro-card .form-control,
+.cadastro-card .form-select {
+  background: #F5FFF7;
+  color: #24352d;
+  border-color: #c6ddcc;
+}
+
+.login-container .form-control:focus,
+.cadastro-card .form-control:focus,
+.login-container .form-select:focus,
+.cadastro-card .form-select:focus {
+  background: #F5FFF7;
+  border-color: #5b9b70;
+  box-shadow: 0 0 0 0.15rem rgba(49, 108, 74, 0.2);
+}
+
+.btn-login-linkif,
+.cadastro-card .btn-enviar {
+  background: #245477;
+  color: #fff;
+}
+
+.btn-login-linkif:hover,
+.cadastro-card .btn-enviar:hover {
+  background: #1d4562;
+  color: #fff;
+}
+
+@media (max-width: 576px) {
+  .cadastro-page,
+  .login-linkif {
+    padding: 24px 14px;
+  }
+
+  .cadastro-card .right-panel {
+    padding: 24px 18px;
+  }
+}
+
+/* Verde pastel mais claro nos painéis de autenticação */
+.cadastro-card .right-panel,
+.login-container .login-left,
+.cadastro-card .right-panel .content-card,
+.login-container .content-card {
+  background-color: #DDF5E2;
+  background-image: none;
+}
+
+/* Abas de tipo de cadastro em verde pastel */
+.cadastro-card .tab-btn,
+.cadastro-card .refined-tab-btn {
+  background: #EAF8ED;
+  color: #245477;
+}
+
+.cadastro-card .tab-btn:hover,
+.cadastro-card .refined-tab-btn:hover {
+  background: #DDF5E2;
+  color: #245477;
+}
+
+.cadastro-card .tab-btn.active,
+.cadastro-card .refined-tab-btn.active,
+.cadastro-card .refined-tab-btn.nav-link.active {
+  background: #DDF5E2;
+  color: #245477;
+}
+
+.cadastro-card .tab-btn.active::before,
+.cadastro-card .refined-tab-btn.active::before,
+.cadastro-card .refined-tab-btn.nav-link.active::before {
+  background: #65B77B;
+}
+
+/* Botões principais do hero alinhados à identidade azul-marinho */
+.btn-hero {
+  background: #245477;
+  color: #fff;
+  box-shadow: 0 3px 0 rgba(18, 47, 68, 0.28);
+}
+
+.btn-hero:hover,
+.btn-hero:focus-visible {
+  background: #1d4562;
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(36, 84, 119, 0.24);
+}
