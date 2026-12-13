@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Manual do Usuário da plataforma LinkIF, projeto Potengi Digital do IFRN.">
+  <meta name="theme-color" content="#102b4e">
+  <title>Manual do Usuário | LinkIF</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    :root { --navy: #102b4e; --navy-2: #183d66; --green: #2e8064; --green-pale: #e7f3ed; --blue-pale: #edf3fa; }
+    html { scroll-behavior: smooth; scroll-padding-top: 1.25rem; }
+    body { background: #f5f7fa; color: #26364a; }
+    .topbar { background: var(--navy); }
+    .brand-mark { color: #fff; font-weight: 750; letter-spacing: .04em; }
+    .brand-mark span { color: #74c7a1; }
+    .hero { background: linear-gradient(125deg, var(--navy), var(--navy-2)); color: #fff; }
+    .hero .eyebrow { color: #9cddbd; text-transform: uppercase; letter-spacing: .12em; font-size: .78rem; font-weight: 700; }
+    .hero p { color: #dce7f2; max-width: 48rem; }
+    .quick-nav { background: #fff; border-bottom: 1px solid #e1e7ee; }
+    .quick-nav .nav-link { color: var(--navy); font-weight: 600; white-space: nowrap; }
+    .quick-nav .nav-link:hover, .quick-nav .nav-link:focus { color: var(--green); }
+    .section-card { background: #fff; border: 1px solid #e7ebf0; border-radius: 1rem; box-shadow: 0 .5rem 1.5rem rgba(16,43,78,.045); }
+    .section-heading { color: var(--navy); }
+    .section-heading .number { display: inline-grid; place-items: center; width: 2.35rem; height: 2.35rem; margin-right: .55rem; border-radius: .75rem; background: var(--green-pale); color: var(--green); font-size: 1rem; vertical-align: middle; }
+    .route { display: inline-block; padding: .14rem .42rem; border-radius: .4rem; background: var(--blue-pale); color: #24486f; font-size: .9em; overflow-wrap: anywhere; }
+    .step-list li { padding-left: .35rem; margin-bottom: .55rem; }
+    .tip { border-left: .25rem solid var(--green); background: var(--green-pale); }
+    .note { border-left: .25rem solid #6284ac; background: var(--blue-pale); }
+    .shot-placeholder { min-height: 5rem; border: 1px dashed #9aabbd; border-radius: .75rem; background: #fbfcfe; color: #697b8e; }
+    .shot-placeholder img { max-width: 100%; height: auto; }
+    footer { background: var(--navy); color: #dce7f2; }
+    footer a { color: #9cddbd; }
+    @media (min-width: 992px) { .quick-nav .nav { justify-content: center; } }
+  </style>
+</head>
+<body>
+  <header class="topbar py-3">
+    <div class="container d-flex align-items-center justify-content-between">
+      <a class="brand-mark text-decoration-none fs-4" href="#inicio" aria-label="LinkIF, início">Link<span>IF</span></a>
+      <span class="text-white-50 small d-none d-sm-inline">Potengi Digital · IFRN</span>
+    </div>
+  </header>
+
+  <nav class="quick-nav sticky-top" aria-label="Navegação rápida">
+    <div class="container">
+      <div class="nav flex-nowrap overflow-x-auto py-2 gap-1">
+        <a class="nav-link" href="#publico">Acesso Público</a>
+        <a class="nav-link" href="#conta">Cadastro e Login</a>
+        <a class="nav-link" href="#estudante">Aluno</a>
+        <a class="nav-link" href="#empresa">Empresa</a>
+        <a class="nav-link" href="#coordenacao">Coordenação</a>
+        <a class="nav-link" href="#ajuda">Ajuda</a>
+      </div>
+    </div>
+  </nav>
+
+  <section id="inicio" class="hero py-5">
+    <div class="container py-lg-3">
+      <div class="eyebrow mb-2">Manual do Usuário</div>
+      <h1 class="display-5 fw-bold mb-3">Guia da plataforma LinkIF</h1>
+      <p class="lead mb-4">Encontre oportunidades, conheça os cursos do IFRN, conecte empresas a estudantes e acompanhe as atividades da plataforma.</p>
+      <div class="d-flex flex-wrap gap-2">
+        <a class="btn btn-success" href="#publico"><i class="bi bi-compass me-1"></i> Começar pelo site</a>
+        <a class="btn btn-outline-light" href="#conta"><i class="bi bi-person-plus me-1"></i> Acessar ou criar conta</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="container py-4 py-lg-5">
+    <section id="publico" class="section-card p-4 p-lg-5 mb-4">
+      <h2 class="section-heading h3 fw-bold mb-3"><span class="number">1</span> Acesso Público (Visitante)</h2>
+      <p>A página inicial e as páginas institucionais apresentam informações públicas. Na barra superior da página inicial, use os atalhos <strong>Sobre</strong>, <strong>Formação Profissional</strong>, <strong>Para Estudantes</strong>, <strong>Para Empresas</strong> e <strong>Contato</strong>.</p>
+
+      <div class="row g-3 mt-1">
+        <div class="col-md-6">
+          <div class="h-100 rounded-4 p-3 p-lg-4" style="background:var(--blue-pale)">
+            <h3 class="h5 fw-bold text-primary-emphasis"><i class="bi bi-mortarboard me-2"></i>Conhecer cursos</h3>
+            <ol class="step-list mb-0">
+              <li>Na seção <strong>Formação Profissional</strong>, percorra os cards de cursos.</li>
+              <li>Selecione <strong>Ver Mais</strong> para abrir o perfil, com descrição, competências e áreas de atuação.</li>
+            </ol>
+            <p class="small mt-3 mb-0">Rotas: <span class="route">/</span> e <span class="route">/perfis/&lt;perfil_id&gt;/</span>.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="h-100 rounded-4 p-3 p-lg-4" style="background:var(--green-pale)">
+            <h3 class="h5 fw-bold" style="color:var(--green)"><i class="bi bi-newspaper me-2"></i>Ler notícias</h3>
+            <ol class="step-list mb-0">
+              <li>Na seção <strong>Notícias</strong>, escolha <strong>Detalhar notícia</strong> para ler uma publicação.</li>
+              <li>Use <strong>Saiba mais</strong> para ver a lista de notícias.</li>
+            </ol>
+            <p class="small mt-3 mb-0">Rotas: <span class="route">/noticias/</span> e <span class="route">/noticias/&lt;noticia_id&gt;/</span>.</p>
+          </div>
+        </div>
+      </div>
+      <!-- INSERIR PRINT AQUI: Página inicial, atalhos e seção Formação Profissional. -->
+      <!-- <img src="images/inicio-formacao.png" alt="Página inicial e perfis de formação" class="img-fluid rounded-4"> -->
+
+      <hr class="my-4">
+      <h3 class="h5 fw-bold section-heading">Consultar vagas disponíveis</h3>
+      <ol class="step-list">
+        <li>Abra <strong>Para Estudantes</strong> no menu da página inicial e localize <strong>Vagas Disponíveis</strong>.</li>
+        <li>Na caixa <strong>Filtrar vagas</strong>, preencha um ou mais campos: <strong>Nome da vaga</strong>, <strong>Cidade</strong>, <strong>Tipo</strong>, <strong>Curso</strong> e <strong>Modalidade</strong>.</li>
+        <li>Pressione <strong>Aplicar Filtros</strong>. Os resultados exibem vagas publicadas; use a paginação para continuar a busca.</li>
+        <li>No card, selecione <strong>Ver detalhes</strong> para consultar descrição e requisitos. Para iniciar candidatura, escolha <strong>Candidatar-se</strong>.</li>
+      </ol>
+      <p class="small text-secondary">Rota: <span class="route">/para-estudantes/</span>. Detalhes da vaga: <span class="route">/vagas/&lt;vaga_id&gt;/</span>. Candidatura requer login de aluno aprovado.</p>
+      <!-- INSERIR PRINT AQUI: Filtros e cards em Vagas Disponíveis. -->
+      <!-- <img src="images/vagas-filtros.png" alt="Filtros de vagas disponíveis" class="img-fluid rounded-4"> -->
+
+      <hr class="my-4">
+      <h3 class="h5 fw-bold section-heading">Enviar mensagem pelo formulário de contato</h3>
+      <ol class="step-list mb-3">
+        <li>Na página inicial, navegue até <strong>Contato</strong>.</li>
+        <li>Preencha <strong>Nome</strong>, <strong>E-mail</strong> e <strong>Mensagem</strong>, e pressione <strong>Enviar Mensagem</strong>.</li>
+        <li>O sistema exige uma sessão autenticada para concluir o envio. Se ainda não entrou, faça login e volte ao formulário.</li>
+      </ol>
+      <div class="alert note mb-0"><i class="bi bi-info-circle me-2"></i>Visitantes podem ver o formulário, mas o envio sem login redireciona para <strong>Entrar</strong>. Mensagens enviadas podem ser respondidas pela Coordenação na área <strong>Mensagens</strong>.</div>
+      <!-- INSERIR PRINT AQUI: Formulário Contato, campos e botão Enviar Mensagem. -->
+      <!-- <img src="images/contato.png" alt="Formulário de contato" class="img-fluid rounded-4"> -->
+    </section>
+
+    <section id="conta" class="section-card p-4 p-lg-5 mb-4">
+      <h2 class="section-heading h3 fw-bold mb-3"><span class="number">2</span> Cadastro e Login</h2>
+      <h3 class="h5 fw-bold">Criar uma conta de Aluno ou Empresa</h3>
+      <ol class="step-list">
+        <li>Selecione <strong>Cadastre-se</strong> na barra superior para abrir a página de cadastro.</li>
+        <li>Escolha a aba <strong>Aluno</strong> ou <strong>Empresa</strong>.</li>
+        <li>No cadastro de aluno, informe e-mail, nome de usuário, curso e senha. No cadastro de empresa, informe nome, e-mail, telefone, CNPJ e senha.</li>
+        <li>Pressione <strong>Cadastrar Aluno</strong> ou <strong>Cadastrar Empresa</strong>. Após o cadastro, a página confirma o registro e encaminha para <strong>Login</strong>.</li>
+        <li>Aguarde a análise da Coordenação. O painel exibe o aviso de perfil em análise; funcionalidades de aluno ou empresa dependentes de aprovação ficam disponíveis após aprovação.</li>
+      </ol>
+      <p class="small text-secondary">Rotas: <span class="route">/usuarios/cadastro/</span>, <span class="route">/usuarios/cadastro/aluno/</span> e <span class="route">/usuarios/cadastro/empresa/</span>.</p>
+      <!-- INSERIR PRINT AQUI: Abas Aluno e Empresa no cadastro. -->
+      <!-- <img src="images/cadastro-contas.png" alt="Cadastro de aluno e empresa" class="img-fluid rounded-4"> -->
+
+      <hr class="my-4">
+      <h3 class="h5 fw-bold">Entrar</h3>
+      <ol class="step-list">
+        <li>Selecione <strong>Entrar</strong> no topo do site.</li>
+        <li>Informe seu e-mail e senha e pressione <strong>Entrar</strong>.</li>
+        <li>O acesso encaminha ao painel correspondente ao perfil.</li>
+      </ol>
+      <p class="small text-secondary">Rota: <span class="route">/usuarios/login/</span>. A tela também apresenta o título <strong>Login</strong> e o link <strong>Cadastre-se</strong>.</p>
+
+      <h3 class="h5 fw-bold mt-4">Recuperar senha</h3>
+      <ol class="step-list">
+        <li>Na tela <strong>Login</strong>, selecione <strong>Esqueci minha senha</strong>.</li>
+        <li>Informe o e-mail da conta e pressione <strong>Continuar</strong>.</li>
+        <li>Abra o link de redefinição recebido por e-mail e defina a nova senha.</li>
+      </ol>
+      <p class="small text-secondary mb-0">Rotas padrão de recuperação: <span class="route">/accounts/password_reset/</span> e páginas seguintes de confirmação e conclusão.</p>
+      <!-- INSERIR PRINT AQUI: Login e opção Esqueci minha senha. -->
+      <!-- <img src="images/login-recuperacao.png" alt="Login e recuperação de senha" class="img-fluid rounded-4"> -->
+    </section>
+
+    <section id="estudante" class="section-card p-4 p-lg-5 mb-4">
+      <h2 class="section-heading h3 fw-bold mb-3"><span class="number">3</span> Guia do Estudante (Aluno)</h2>
+      <h3 class="h5 fw-bold">Abrir o painel</h3>
+      <ol class="step-list">
+        <li>Entre com sua conta aprovada. O menu do painel contém <strong>Meu Painel</strong>, <strong>Minhas Candidaturas</strong> e <strong>Mensagens</strong>.</li>
+        <li>Em <strong>Meu Painel</strong>, consulte <strong>Vagas Disponíveis</strong>, <strong>Candidaturas Ativas</strong>, recomendações e suas últimas candidaturas.</li>
+      </ol>
+      <p class="small text-secondary">Rota do painel: <span class="route">/dashboard/aluno/</span>.</p>
+
+      <h3 class="h5 fw-bold mt-4">Filtrar e consultar vagas</h3>
+      <ol class="step-list">
+        <li>Abra <strong>Para Estudantes</strong> e encontre <strong>Vagas Disponíveis</strong>.</li>
+        <li>Em <strong>Filtrar vagas</strong>, use os campos <strong>Nome da vaga</strong>, <strong>Cidade</strong>, <strong>Tipo</strong>, <strong>Curso</strong> e <strong>Modalidade</strong>.</li>
+        <li>Pressione <strong>Aplicar Filtros</strong>. Use <strong>Ver detalhes</strong> no card para ler <strong>Descrição</strong> e <strong>Requisitos</strong>.</li>
+      </ol>
+      <!-- INSERIR PRINT AQUI: Busca de vagas filtrada por curso, cidade, tipo ou modalidade. -->
+      <!-- <img src="images/aluno-busca-vagas.png" alt="Aluno filtrando vagas" class="img-fluid rounded-4"> -->
+
+      <h3 class="h5 fw-bold mt-4">Enviar candidatura</h3>
+      <ol class="step-list">
+        <li>Na vaga desejada, selecione <strong>Candidatar-se</strong>.</li>
+        <li>Leia os dados da oportunidade e, se desejar, escreva uma mensagem no campo de candidatura.</li>
+        <li>Pressione <strong>Confirmar candidatura</strong>. A tela confirma o envio e encaminha para <strong>Minhas Candidaturas</strong>.</li>
+      </ol>
+      <div class="alert tip"><i class="bi bi-check-circle me-2"></i>A candidatura só pode ser enviada por aluno aprovado e uma vez por vaga.</div>
+      <!-- INSERIR PRINT AQUI: Formulário Enviar candidatura e botão Confirmar candidatura. -->
+      <!-- <img src="images/aluno-candidatura.png" alt="Confirmar candidatura a uma vaga" class="img-fluid rounded-4"> -->
+
+      <h3 class="h5 fw-bold mt-4">Acompanhar status e cancelar</h3>
+      <ol class="step-list">
+        <li>No painel, abra <strong>Minhas Candidaturas</strong> para consultar vaga, data e status, como <strong>Pendente</strong>, <strong>Em análise</strong>, <strong>Aprovado</strong> ou <strong>Recusado</strong>.</li>
+        <li>Use <strong>Ver Vaga</strong> para rever os detalhes ou <strong>Cancelar</strong> na candidatura que deseja remover.</li>
+        <li>Na página <strong>Cancelar Candidatura</strong>, confirme com <strong>Cancelar Candidatura</strong>. Para voltar sem cancelar, use <strong>Voltar</strong>.</li>
+      </ol>
+      <p class="small text-secondary mb-0">Rotas: <span class="route">/dashboard/aluno/candidaturas/</span> e <span class="route">/dashboard/aluno/candidatura/&lt;cand_id&gt;/cancelar/</span>.</p>
+      <!-- INSERIR PRINT AQUI: Minhas Candidaturas, status e confirmação de cancelamento. -->
+      <!-- <img src="images/aluno-status-cancelamento.png" alt="Status e cancelamento de candidatura" class="img-fluid rounded-4"> -->
+    </section>
+
+    <section id="empresa" class="section-card p-4 p-lg-5 mb-4">
+      <h2 class="section-heading h3 fw-bold mb-3"><span class="number">4</span> Guia da Empresa / Instituição</h2>
+      <div class="alert note"><i class="bi bi-hourglass-split me-2"></i>Depois do cadastro, aguarde aprovação. O painel informa quando o perfil está <strong>em análise pela coordenação</strong>; as funções de empresa são liberadas após aprovação.</div>
+
+      <h3 class="h5 fw-bold">Painel e menus</h3>
+      <p>Entre com a conta da empresa. No menu do painel ficam <strong>Meu Painel</strong>, <strong>Minhas Vagas</strong>, <strong>Cadastrar Vaga</strong>, <strong>Candidaturas Recebidas</strong>, <strong>Acompanhar Vagas</strong> e <strong>Mensagens</strong>. O painel apresenta vagas cadastradas, vagas aguardando aprovação e candidaturas recebidas.</p>
+
+      <h3 class="h5 fw-bold mt-4">Cadastrar vaga</h3>
+      <ol class="step-list">
+        <li>Abra <strong>Cadastrar Vaga</strong> no menu lateral.</li>
+        <li>Em <strong>Informações da vaga</strong>, preencha os campos exibidos: título, descrição, requisitos, curso relacionado, tipo, modalidade, remuneração, cidade, bairro, data de início e data de término.</li>
+        <li>Pressione <strong>Salvar e enviar para aprovação</strong>.</li>
+        <li>A vaga aparecerá em <strong>Minhas Vagas</strong> com status pendente até a Coordenação analisar.</li>
+      </ol>
+      <p class="small text-secondary">Rota: <span class="route">/dashboard/empresa/vagas/cadastrar/</span>.</p>
+      <!-- INSERIR PRINT AQUI: Formulário Informações da vaga e envio para aprovação. -->
+      <!-- <img src="images/empresa-cadastrar-vaga.png" alt="Cadastro de vaga pela empresa" class="img-fluid rounded-4"> -->
+
+      <h3 class="h5 fw-bold mt-4">Editar, excluir e acompanhar vagas</h3>
+      <ol class="step-list">
+        <li>Abra <strong>Minhas Vagas</strong>. Nos cards, use <strong>Ver</strong>, <strong>Editar</strong> ou <strong>Excluir</strong>.</li>
+        <li>Ao editar, atualize os campos e pressione <strong>Atualizar vaga</strong>. A vaga é reenviada para aprovação.</li>
+        <li>Ao excluir, confirme a ação no modal exibido.</li>
+        <li>Em <strong>Acompanhar Vagas</strong>, escolha a <strong>Etapa da vaga</strong> e pressione <strong>Salvar alterações</strong> para atualizar uma vaga aprovada.</li>
+      </ol>
+
+      <h3 class="h5 fw-bold mt-4">Consultar candidaturas recebidas</h3>
+      <ol class="step-list">
+        <li>Abra <strong>Candidaturas Recebidas</strong> para ver a lista relacionada às vagas da empresa.</li>
+        <li>Na linha da candidatura, selecione <strong>Ver detalhes</strong>.</li>
+        <li>Consulte as informações do candidato e a mensagem enviada. Em <strong>Alterar status da candidatura</strong>, escolha <strong>Em análise</strong>, <strong>Aprovado / Selecionado</strong> ou <strong>Reprovado</strong> e pressione <strong>Atualizar Status</strong>.</li>
+      </ol>
+      <p class="small text-secondary mb-0">Rotas principais: <span class="route">/dashboard/empresa/vagas/</span>, <span class="route">/dashboard/empresa/acompanhar_vagas/</span> e <span class="route">/dashboard/empresa/candidaturas/</span>.</p>
+      <!-- INSERIR PRINT AQUI: Minhas Vagas, Candidaturas Recebidas e detalhes de candidatura. -->
+      <!-- <img src="images/empresa-gerenciar-vagas-candidaturas.png" alt="Gestão de vagas e candidaturas" class="img-fluid rounded-4"> -->
+    </section>
+
+    <section id="coordenacao" class="section-card p-4 p-lg-5 mb-4">
+      <h2 class="section-heading h3 fw-bold mb-3"><span class="number">5</span> Guia da Coordenação de Extensão</h2>
+      <p>Entre com a conta de coordenação. O menu administrativo reúne <strong>Painel Geral</strong>, funções de vagas, gestão de usuários, perfis, relatórios, mensagens, notícias e configurações do site.</p>
+      <!-- INSERIR PRINT AQUI: Painel Geral e menu da Coordenação de Extensão. -->
+      <!-- <img src="images/coordenacao-painel.png" alt="Painel Geral da coordenação" class="img-fluid rounded-4"> -->
+
+      <div class="accordion mt-4" id="guiaCoordenacao">
+        <div class="accordion-item">
+          <h3 class="accordion-header" id="headingAprovarUsuarios"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#aprovarUsuarios" aria-expanded="true" aria-controls="aprovarUsuarios">Aprovar ou reprovar alunos e empresas</button></h3>
+          <div id="aprovarUsuarios" class="accordion-collapse collapse show" aria-labelledby="headingAprovarUsuarios" data-bs-parent="#guiaCoordenacao"><div class="accordion-body">
+            <ol class="step-list mb-0"><li>Abra <strong>Gerenciar Alunos</strong> ou <strong>Gerenciar Empresas</strong>.</li><li>Use <strong>Pendentes</strong>, <strong>Aprovados</strong>, <strong>Reprovados</strong> ou <strong>Limpar</strong> para filtrar a tabela.</li><li>Na coluna de aprovação, escolha <strong>Aprovar</strong> ou <strong>Reprovar</strong> e confirme a decisão.</li></ol>
+          </div></div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header" id="headingAprovarVagas"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aprovarVagas" aria-expanded="false" aria-controls="aprovarVagas">Aprovar ou reprovar vagas</button></h3>
+          <div id="aprovarVagas" class="accordion-collapse collapse" aria-labelledby="headingAprovarVagas" data-bs-parent="#guiaCoordenacao"><div class="accordion-body">Abra <strong>Aprovar Vagas</strong>, confira cada oportunidade pendente e selecione <strong>Aprovar</strong> ou <strong>Reprovar</strong>. Vagas aprovadas passam a ser exibidas na área pública de vagas disponíveis.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header" id="headingPerfis"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#perfis" aria-expanded="false" aria-controls="perfis">Cadastrar perfis de formação (cursos)</button></h3>
+          <div id="perfis" class="accordion-collapse collapse" aria-labelledby="headingPerfis" data-bs-parent="#guiaCoordenacao"><div class="accordion-body"><ol class="step-list mb-0"><li>Abra <strong>Perfis de Formação</strong> e selecione <strong>Novo Perfil</strong>.</li><li>Preencha <strong>Informações do Perfil</strong> e pressione <strong>Salvar</strong>.</li><li>Na edição do perfil, cadastre <strong>Competências</strong> e <strong>Áreas de Atuação</strong> usando os campos <strong>Adicionar nova competência...</strong> e <strong>Adicionar nova área...</strong>, depois pressione <strong>Adicionar</strong>.</li></ol></div></div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header" id="headingMensagens"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mensagens" aria-expanded="false" aria-controls="mensagens">Responder mensagens</button></h3>
+          <div id="mensagens" class="accordion-collapse collapse" aria-labelledby="headingMensagens" data-bs-parent="#guiaCoordenacao"><div class="accordion-body"><ol class="step-list mb-0"><li>Abra <strong>Mensagens</strong> no menu de Gestão.</li><li>Use <strong>Ver</strong> para consultar a mensagem e <strong>Responder</strong> para abrir o formulário.</li><li>Preencha <strong>Sua resposta</strong> e pressione <strong>Enviar</strong>.</li></ol></div></div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header" id="headingRelatorios"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#relatorios" aria-expanded="false" aria-controls="relatorios">Visualizar relatórios</button></h3>
+          <div id="relatorios" class="accordion-collapse collapse" aria-labelledby="headingRelatorios" data-bs-parent="#guiaCoordenacao"><div class="accordion-body">Abra <strong>Relatórios</strong> para consultar os totais do sistema, usuários, vagas e candidaturas.</div></div>
+        </div>
+      </div>
+      <!-- INSERIR PRINT AQUI: Gerenciar usuários e ações Aprovar/Reprovar. -->
+      <!-- <img src="images/coordenacao-usuarios.png" alt="Aprovação de usuários" class="img-fluid rounded-4 mt-3"> -->
+      <!-- INSERIR PRINT AQUI: Aprovar Vagas, Perfis de Formação, Mensagens e Relatórios. -->
+      <!-- <img src="images/coordenacao-vagas-perfis-mensagens.png" alt="Ferramentas da coordenação" class="img-fluid rounded-4 mt-3"> -->
+
+      <div class="alert note mt-4 mb-0"><i class="bi bi-grid me-2"></i>Outros menus disponíveis: <strong>Minhas Vagas</strong>, <strong>Cadastrar Vaga</strong>, <strong>Acompanhar Vagas</strong>, <strong>Listar notícias</strong>, <strong>Cadastrar notícia</strong> e <strong>Informações do Site</strong>.</div>
+    </section>
+
+    <section id="ajuda" class="section-card p-4 p-lg-5 mb-4">
+      <h2 class="section-heading h3 fw-bold mb-3"><span class="number"><i class="bi bi-question-lg"></i></span> Acesso e ajuda</h2>
+      <ul class="mb-0">
+        <li>Em áreas autenticadas, abra o menu do perfil para acessar <strong>Meu Perfil</strong>, <strong>Alterar Senha</strong> e <strong>Sair</strong>.</li>
+        <li>Se um menu não aparecer, confirme se entrou com o tipo de conta correto e se a conta já foi aprovada pela Coordenação.</li>
+        <li>Para apoio, use <strong>Fale Conosco</strong> no rodapé. O envio do formulário de contato requer login.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="py-4">
+    <div class="container d-flex flex-column flex-sm-row justify-content-between gap-2">
+      <span>LinkIF · Projeto Potengi Digital · IFRN Campus São Paulo do Potengi</span>
+      <a href="#inicio" class="text-decoration-none">Voltar ao início ↑</a>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

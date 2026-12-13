@@ -262,7 +262,7 @@ def empresa_vagas(request):
         "url_remover": "dashboard:ajax_remover_vaga",
 
         # cards
-        "partial": "dashboard/partials/_lista_vagas_cards.html",
+        "partial": "dashboard/partials/vagas/_lista_vagas_cards.html",
         "objects": vagas,
     }
 
