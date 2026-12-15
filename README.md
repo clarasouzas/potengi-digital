@@ -14,7 +14,8 @@ Além da divulgação de vagas de estágio e jovem aprendiz, a plataforma fortal
 ## Documentação e Manuais
 - **Manual do Usuário (Repositório):** [`docs/index.html`](docs/index.html)
 - **Manual do Usuário (Online no Sistema):** acesse a rota `/manual/` ou pelo link "Manual do Usuário" no rodapé do site.
-
+- **Manual Técnico (Repositório):** [`docs/manual-tecnico.md`](docs/manual-tecnico.md)
+- 
 ## Funcionalidades
 
 - Cadastro e autenticação de diferentes perfis (alunos, ex-alunos, empresas e coordenação).  
